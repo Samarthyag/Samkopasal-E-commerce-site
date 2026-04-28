@@ -1,0 +1,71 @@
+/* Shop Hero */
+#shop-hero {
+  background: linear-gradient(135deg, #088178, #1e5f74);
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+#shop-hero h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+#shop-hero p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: auto;
+  color: black;
+}
+
+/* Product Grid */
+#shop-products {
+  text-align: center;
+}
+.shop-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+.shop-card {
+  width: 30%;
+  min-width: 250px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+  margin-bottom: 30px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+.shop-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.4);
+}
+.shop-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.shop-card .info {
+  padding: 20px;
+  text-align: left;
+}
+.shop-card h4 {
+  font-size: 18px;
+  color: #222;
+  margin-bottom: 8px;
+}
+.shop-card p {
+  font-size: 14px;
+  color: #465b52;
+  margin-bottom: 10px;
+}
+.shop-card .price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #088178;
+  display: block;
+  margin-bottom: 12px;
+}
+.shop-card button {
+  width: 100%;
+}
